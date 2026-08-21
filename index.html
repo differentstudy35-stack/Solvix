@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Solvix — Problems to Solutions</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/">Solvix</a>
+    <nav>
+      <button id="loginBtn" class="ghost">Login</button>
+      <button id="registerBtn" class="primary">Get started</button>
+      <button id="logoutBtn" class="ghost hidden">Logout</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <span class="eyebrow">SOLVIX</span>
+        <h1>Companies bring the problem.<br><span>People bring the solution.</span></h1>
+        <p>Public problems. Private solutions. A secure place to connect real business challenges with people who can solve them.</p>
+        <div id="heroActions" class="actions"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">OPEN PROBLEMS</span>
+          <h2>Problems waiting for ideas</h2>
+        </div>
+        <button id="postBtn" class="primary hidden">+ Post a problem</button>
+      </div>
+      <div id="problemList" class="grid"></div>
+    </section>
+
+    <section id="dashboard" class="section hidden">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">DASHBOARD</span>
+          <h2 id="dashboardTitle"></h2>
+        </div>
+      </div>
+      <div id="dashboardContent"></div>
+    </section>
+  </main>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-card">
+      <button class="x" id="closeModal">×</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
